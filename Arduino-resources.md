@@ -8,7 +8,8 @@
 * [Timers](https://www.heise.de/developer/artikel/Timer-Counter-und-Interrupts-3273309.html)
 
 
- #define ledPin 13
+''' 
+#define ledPin 13
  void setup()
 {
   pinMode(ledPin, OUTPUT);  // Ausgabe LED festlegen
