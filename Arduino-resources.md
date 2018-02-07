@@ -1,11 +1,10 @@
 *This page collects interesting information used during delevopment*
 
-
-* "Timer Interrupts":http://www.avrbeginners.net/architecture/timers/timers.html#ocr
-* "Arduino-IRremote":https://github.com/z3t0/Arduino-IRremote
-* "Multi Camera IR Lib":https://github.com/dharmapurikar/Arduino/tree/master/libraries/multiCameraIrControl
-* "IR LED Specs":http://www.vishay.com/docs/81009/tsal6100.pdf
-* "IR discussion":https://arduino.stackexchange.com/questions/36758/using-a-transistor-to-get-100ma-on-a-ir-led
+* [Timer Interrupts](http://www.avrbeginners.net/architecture/timers/timers.html#ocr)
+* [Arduino-IRremote](https://github.com/z3t0/Arduino-IRremote)
+* [Multi Camera IR Lib](https://github.com/dharmapurikar/Arduino/tree/master/libraries/multiCameraIrControl)
+* [IR LED Specs](http://www.vishay.com/docs/81009/tsal6100.pdf)
+* [IR discussion](https://arduino.stackexchange.com/questions/36758/using-a-transistor-to-get-100ma-on-a-ir-led)
 
 
 define ledPin 13
