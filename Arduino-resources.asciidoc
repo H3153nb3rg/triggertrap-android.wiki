@@ -6,8 +6,8 @@ This page collects interesting information used during delevopment
 
 
 
-bc #define ledPin 13
-
+bc 
+#define ledPin 13
 void setup()
 {
   pinMode(ledPin, OUTPUT);  // Ausgabe LED festlegen
