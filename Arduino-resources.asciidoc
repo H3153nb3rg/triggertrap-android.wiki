@@ -1,0 +1,8 @@
+This page collects interesting information used during delevopment
+
+* "Timer Interrupts":http://www.avrbeginners.net/architecture/timers/timers.html#ocr
+* "Arduino-IRremote":https://github.com/z3t0/Arduino-IRremote
+* "Multi Camera IR Lib":https://github.com/dharmapurikar/Arduino/tree/master/libraries/multiCameraIrControl
+
+
+
