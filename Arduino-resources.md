@@ -7,7 +7,7 @@
 * [IR discussion](https://arduino.stackexchange.com/questions/36758/using-a-transistor-to-get-100ma-on-a-ir-led)
 
 
-define ledPin 13
+#define ledPin 13
 void setup()
 {
   pinMode(ledPin, OUTPUT);  // Ausgabe LED festlegen
