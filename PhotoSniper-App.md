@@ -18,6 +18,14 @@ Photosniper is an Android based app that provides several ways to control your c
 
 
 ### Communication 
+There are 2 distinct possiblilities to use the app
+either the common way using the SniperBox Hardware or the more
+specific one using WiFi for SONY cameras 
+
+#### Bluetooth communication to SniperBox
+
+#### Direct WiFi Communication to SONY camera
+
 ### Shutter trigger
 
 1. Trigger via Sniper Box
