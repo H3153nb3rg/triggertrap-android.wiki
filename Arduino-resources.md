@@ -7,7 +7,7 @@
 * [IR discussion](https://arduino.stackexchange.com/questions/36758/using-a-transistor-to-get-100ma-on-a-ir-led)
 * [Timers](https://www.heise.de/developer/artikel/Timer-Counter-und-Interrupts-3273309.html)
 
-
+Initializing the timer interrupt
 ``` 
 #define ledPin 13
  void setup()
@@ -31,4 +31,6 @@ ISR(TIMER1_COMPA_vect)
   digitalWrite(ledPin, digitalRead(ledPin) ^ 1); // LED ein und aus
 }
 ```
+
+setup Looping:
 
