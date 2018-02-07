@@ -5,6 +5,7 @@
 * [Multi Camera IR Lib](https://github.com/dharmapurikar/Arduino/tree/master/libraries/multiCameraIrControl)
 * [IR LED Specs](http://www.vishay.com/docs/81009/tsal6100.pdf)
 * [IR discussion](https://arduino.stackexchange.com/questions/36758/using-a-transistor-to-get-100ma-on-a-ir-led)
+* [Timers](https://www.heise.de/developer/artikel/Timer-Counter-und-Interrupts-3273309.html)
 
 
 #define ledPin 13
