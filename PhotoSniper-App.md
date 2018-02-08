@@ -2,6 +2,9 @@
 
 Photosniper is an Android based app that provides several ways to control your camera remotly.
 
+![App screenshot](https://lh3.googleusercontent.com/HQ-G_31lf2BEdBdHiubv-L3bvV64Woa5FXhVqibn3mWQX08WySd9TMjd3Gpzd8sFhg=h310-rw)
+![Screen 2](https://lh3.googleusercontent.com/dutbm0ufE5cIIOQs4LWIQpFtGCBDz-SBLm4Eeii-NkbUBoqlTN-LsPkoWugPN8Kog3I=h310-rw)
+![Screen 3](https://lh3.googleusercontent.com/x2hEtmtxx888ACGlS4ggB1MPbdeI3fErMHa1G6Gc67ISCYy2oFhvwIGrNsR3u_pzWQ=h310-rw)
 ### Shooting modes 
 
 * Simple shutter
