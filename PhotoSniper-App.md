@@ -27,6 +27,15 @@ specific one using WiFi for SONY cameras
 
 #### Bluetooth communication to [SniperBox](https://github.com/H3153nb3rg/triggertrap-android/wiki/The-SniperBox)
 
+BLE communication is hardwired on UUID level to HC-10 UUIDs !
+
+```java
+public static String CLIENT_CHARACTERISTIC_CONFIG_DESC = "00002902-0000-1000-8000-00805f9b34fb";
+public static String HM_10_CUSTOM_SERVICE = "0000ffe0-0000-1000-8000-00805f9b34fb";
+public static String HM_RX_TX_CUSTOM_CHARACTERISTIC = "0000ffe1-0000-1000-8000-00805f9b34fb";
+```
+
+
 If working with a [SniperBox](https://github.com/H3153nb3rg/triggertrap-android/wiki/The-SniperBox) it is possible to control 2 cameras at once, one connected with a remote shutter cable ( camera specific ) and one over IR wireless remote control! 
 It is even possible to control several IR based cameras sequentially by using the appropriate cmd/IR code sequence 
 
