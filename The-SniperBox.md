@@ -14,6 +14,9 @@ Command | Parameter 1 | Parameter 2
 --- | --- | --- 
 1 Byte | 1 Word | 1 Byte
 
+word is encoded in Network byte-order which is big endian: 
+'byte[] arr=new byte[]{(byte)((x>>8)&0xFF),(byte)(x&0xFF)}; 
+
 ## Command Sequence 
 
 > [BeginTag] [CMD1] [CMD2] .. [CMDN] [ENDTAG]
