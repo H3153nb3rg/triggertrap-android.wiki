@@ -7,4 +7,4 @@ Photosniper is a handy tool to remotly trigger your DSLR using the combination o
 3. For SONY cameras which support WiFi remote controlling a direct app -> camera mode is also available.
 
 
-Get Android directly from store: [PhotoSniper](https://play.google.com/store/apps/details?id=at.photosniper)
+Get Android based app directly from store: [PhotoSniper](https://play.google.com/store/apps/details?id=at.photosniper)
