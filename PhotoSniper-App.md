@@ -5,14 +5,21 @@ Photosniper is an Android based app that provides several ways to control your c
 ![App screenshot](https://lh3.googleusercontent.com/HQ-G_31lf2BEdBdHiubv-L3bvV64Woa5FXhVqibn3mWQX08WySd9TMjd3Gpzd8sFhg=h310-rw)
 ![Screen 2](https://lh3.googleusercontent.com/dutbm0ufE5cIIOQs4LWIQpFtGCBDz-SBLm4Eeii-NkbUBoqlTN-LsPkoWugPN8Kog3I=h310-rw)
 ![Screen 3](https://lh3.googleusercontent.com/x2hEtmtxx888ACGlS4ggB1MPbdeI3fErMHa1G6Gc67ISCYy2oFhvwIGrNsR3u_pzWQ=h310-rw)
-### Shooting modes 
+# Shooting modes 
 
-* Simple shutter
-* Release shutter
-* Touch and Go shutter
-* Start/Stop shutter
-* Timed shutter
-* Countdown shutter
+##  Simple shutter
+ > simply press the shutter in the app to trigger the shutter remotely
+## Release shutter
+ > simply release the shutter in the app to trigger the shutter remotely
+## Touch and Go shutter
+ > press the shutter in the app to trigger the shutter remotely and release the button to remotely release the shutter
+## Start/Stop shutter
+ > press the shutter in the app once to close the shutter remotely
+ > press the shutter in the app a second time to release the shutter remotely
+## Timed shutter
+> enter shutter time and press the shutter to trigger the shutter remotely
+## Countdown shutter
+> enter time after which the shutter should be released remotly
 * Timelapse shutter
 * Ramped Timelapse shutter
 * GPS based shutter
