@@ -1,5 +1,10 @@
 *This page collects interesting information used during delevopment*
 
+Pinouts:
+
+![Aruino v2](https://i2.wp.com/marcusjenkins.com/wp-content/uploads/2014/06/ARDUINO_V2.png)
+
+
 * [Timer Interrupts](http://www.avrbeginners.net/architecture/timers/timers.html#ocr)
 * [Arduino-IRremote](https://github.com/z3t0/Arduino-IRremote)
 * [Multi Camera IR Lib](https://github.com/dharmapurikar/Arduino/tree/master/libraries/multiCameraIrControl)
