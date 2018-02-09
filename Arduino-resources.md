@@ -1,10 +1,14 @@
 *This page collects interesting information used during delevopment*
 
-Pinouts:
 
+## Arduino Nano
+![Arduino NANO](http://simba-os.readthedocs.io/en/latest/_images/arduino-nano-pinout.png)
+## Arduino V2
 ![Aruino v2](https://i2.wp.com/marcusjenkins.com/wp-content/uploads/2014/06/ARDUINO_V2.png)
 
 
+
+## Links
 * [Timer Interrupts](http://www.avrbeginners.net/architecture/timers/timers.html#ocr)
 * [Arduino-IRremote](https://github.com/z3t0/Arduino-IRremote)
 * [Multi Camera IR Lib](https://github.com/dharmapurikar/Arduino/tree/master/libraries/multiCameraIrControl)
@@ -12,6 +16,8 @@ Pinouts:
 * [IR discussion](https://arduino.stackexchange.com/questions/36758/using-a-transistor-to-get-100ma-on-a-ir-led)
 * [Timers](https://www.heise.de/developer/artikel/Timer-Counter-und-Interrupts-3273309.html)
 * [BLE Modul Specs](ftp://imall.iteadstudio.com/Modules/IM130614001_Serial_Port_BLE_Module_Master_Slave_HM-10/DS_IM130614001_Serial_Port_BLE_Module_Master_Slave_HM-10.pdf)
+
+## Code snippets
 
 Initializing the timer interrupt
 ``` 
