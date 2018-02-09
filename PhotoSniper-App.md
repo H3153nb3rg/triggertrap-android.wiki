@@ -20,11 +20,14 @@ Photosniper is an Android based app that provides several ways to control your c
 > enter shutter time and press the shutter to trigger the shutter remotely
 ## Countdown shutter
 > enter time after which the shutter should be released remotly
-* Timelapse shutter
-* Ramped Timelapse shutter
-* GPS based shutter
-* Sound triggered shutter
-
+## Timelapse shutter
+> enter exposure time and number of pictures then press button to trigger the shutter remotely
+## Ramped Timelapse shutter
+> enter number of pictures and overall time, then define the ramping, finally press button to trigger the shutter remotely
+## GPS based shutter
+> This is distance-based shutter mode so you have to enter the travel distance that has to be made. remote triggering is done automatically 
+## Sound triggered shutter
+> define the sensitivity of the build-in microphone, then after pressing the button sound will trigger the remote shutter
 
 
 ### Communication 
