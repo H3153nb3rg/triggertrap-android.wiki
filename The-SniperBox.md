@@ -52,3 +52,9 @@ Sony | 6
 
 At the moment only one camera can be supported at a single point in time but switching IR is potentially possible any time during a command sequence.
 
+## wireing BLE HM-10 to Arduino
+
+![BLE Module](https://www.heise.de/developer/artikel/Bluetooth-Auf-den-blauen-Zahn-gefuehlt-3361763.html?view=zoom;zoom=8)
+
+
+
