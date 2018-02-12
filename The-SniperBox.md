@@ -35,8 +35,8 @@ Usecase | description | ID | code | example symbolic | example code
 **IR camera ID** | select camera model: id, 0 | **H** | **0x05** | H,1,0 | 0x05 0x00 0x01 0x00
 **stop** | interrupt: no params | **I** | **0x06** | I,0,0 | 0x06 0x00 0x00 0x00
 **BLE** | on off toggle: 0..1,0 | **J** | **0x07** | J,1,0 | 0x07 0x00 0x01 0x00
-**start** | single byte cmd | **<** | **0x00** | < | 0x00
-**stop** | single byte cmd | **>** | **0x0F** | < | 0x0F
+**start** | start cmd | **<** | **0x00** | < | 0x00 0x01 0x02 0x03
+**stop** | stop cmd | **>** | **0x0F** | < | 0x0F 0x0F 0x0F 0x0F
 
 ## IR Camera IDs
 
