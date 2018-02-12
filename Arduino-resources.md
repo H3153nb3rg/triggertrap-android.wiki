@@ -16,6 +16,7 @@
 * [IR discussion](https://arduino.stackexchange.com/questions/36758/using-a-transistor-to-get-100ma-on-a-ir-led)
 * [Timers](https://www.heise.de/developer/artikel/Timer-Counter-und-Interrupts-3273309.html)
 * [BLE Modul Specs](ftp://imall.iteadstudio.com/Modules/IM130614001_Serial_Port_BLE_Module_Master_Slave_HM-10/DS_IM130614001_Serial_Port_BLE_Module_Master_Slave_HM-10.pdf)
+* [Kabelauslöser richtig gemacht](https://www.auctoritas.ch/bauprojekte/6-kamera-fernausloeser-auf-arduino-basis)
 
 ## Code snippets
 
