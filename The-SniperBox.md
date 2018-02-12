@@ -21,9 +21,7 @@ byte[] arr=new byte[]{(byte)((x>>8)&0xFF),(byte)(x&0xFF)};
 
 ## Command Sequence 
 
-> [BeginTag] 
-> [CMD1] [CMD2] .. [CMDN] 
->[ENDTAG]
+> [BeginTag] -> [CMD1] [CMD2] .. [CMDN] -> [ENDTAG]
 
 
 ## Defined commands, meaning and encoding
