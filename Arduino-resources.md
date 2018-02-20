@@ -6,7 +6,7 @@
 ## Arduino V2
 ![Aruino v2](https://i2.wp.com/marcusjenkins.com/wp-content/uploads/2014/06/ARDUINO_V2.png)
 ## ESP 32
-[ESP 32](http://www.pighixxx.com/test/wp-content/uploads/2015/12/ESP32_Pinout_a1_3.png)
+![ESP 32](http://www.pighixxx.com/test/wp-content/uploads/2015/12/ESP32_Pinout_a1_3.png)
 
 
 ## Links
