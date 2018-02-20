@@ -19,7 +19,7 @@
 * [BLE Modul Specs](ftp://imall.iteadstudio.com/Modules/IM130614001_Serial_Port_BLE_Module_Master_Slave_HM-10/DS_IM130614001_Serial_Port_BLE_Module_Master_Slave_HM-10.pdf)
 * [Kabelauslöser richtig gemacht](https://www.auctoritas.ch/bauprojekte/6-kamera-fernausloeser-auf-arduino-basis)
 * [Different Cable Releases](http://www.doc-diy.net/photo/remote_pinout/)
-
+* [ESP 32 Datasheet](https://www.google.at/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&cad=rja&uact=8&ved=0ahUKEwjrxN62v7TZAhXLzqQKHWsnDrcQFghAMAY&url=https%3A%2F%2Fespressif.com%2Fsites%2Fdefault%2Ffiles%2Fdocumentation%2Fesp32_datasheet_en.pdf&usg=AOvVaw36NvMsK4MvrPdxjJU_rLR3)
 ## Code snippets
 
 Initializing the timer interrupt
