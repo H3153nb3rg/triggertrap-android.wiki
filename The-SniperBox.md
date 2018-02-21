@@ -1,4 +1,4 @@
-The **SniperBox** is based on a _Arduino _NANO in combination with a_ HC-10 BLE_ adapter.
+The **SniperBox** is based on a _Arduino _NANO in combination with a _HM-10 BLE_ adapter.
 
 The protocol is designed to be highly efficient and intended to provide the box a complete sequence of commands at once which could need some millisecods to some hours to execute.
 during this time there is no need for the phone to have an open connection to the **SniperBox**.
