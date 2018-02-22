@@ -7,6 +7,9 @@
 ![Aruino v2](https://i2.wp.com/marcusjenkins.com/wp-content/uploads/2014/06/ARDUINO_V2.png)
 ## ESP 32
 ![ESP 32](http://www.pighixxx.com/test/wp-content/uploads/2015/12/ESP32_Pinout_a1_3.png)
+## HM-10
+![wireing BLE HM-10 to Arduino](https://heise.cloudimg.io/width/700/q75.png-lossy-75.webp-lossy-75.foil1/_www-heise-de_/developer/imgs/06/1/9/1/5/8/0/2/UnoHC05LLC_bb-19b097f5a41061d3.png)
+
 
 
 ## Links
@@ -20,6 +23,8 @@
 * [Kabelauslöser richtig gemacht](https://www.auctoritas.ch/bauprojekte/6-kamera-fernausloeser-auf-arduino-basis)
 * [Different Cable Releases](http://www.doc-diy.net/photo/remote_pinout/)
 * [ESP 32 Datasheet](https://www.google.at/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&cad=rja&uact=8&ved=0ahUKEwjrxN62v7TZAhXLzqQKHWsnDrcQFghAMAY&url=https%3A%2F%2Fespressif.com%2Fsites%2Fdefault%2Ffiles%2Fdocumentation%2Fesp32_datasheet_en.pdf&usg=AOvVaw36NvMsK4MvrPdxjJU_rLR3)
+## 
+
 ## Code snippets
 
 Initializing the timer interrupt
