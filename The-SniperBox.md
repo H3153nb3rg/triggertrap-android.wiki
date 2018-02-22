@@ -53,4 +53,22 @@ Sony | 6
 At the moment only one camera can be supported at a single point in time but switching IR is potentially possible any time during a command sequence.
 
 
+## Scripting
+
+If you have more complex scenarios or want to prepare commands at home and only run them your photo location, just prepare a textfile containing the command sequence (symbolic mode ).
+You can open and execute this file with Photosniper and reuse it over and over again!
+
+commands must be line break or ; separated !
+
+Example ( we take 10 picture of 100ms )
+
+````
+<        // start tag
+B,0,0    // close shutter
+D,100,1  // for 1 x 100ms
+C,0,0    // open shutter again
+D,1000,5 // wait for 5 x 1000 ms = 5 sec
+K,10,0   // loop 10x
+>        
+````
 
