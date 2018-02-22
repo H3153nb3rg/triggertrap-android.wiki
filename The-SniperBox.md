@@ -30,7 +30,7 @@ Usecase | description | ID | code | example symbolic | example code
 --- | --- | --- | --- | --- | ---
 **trigger** | close shutter: no params | **B** | **0x01** | B,0,0 | 0x01 0x00 0x00 0x00
 **release** | open shutter: no params | **C** | **0x02** | C,0,0 | 0x02 0x00 0x00 0x00
-**delay** | exposure: ms, loop | **D** | **0x03** | D,100,3 | 0x03 0x00 0xFF 0x03
+**delay** | exposure: ms, loop | **D** | **0x03** | D,100,2 | 0x03 0x00 0x64 0x02
 **loop** | repeat: loops, 0 | **K** | **0x04** | K,10,0 | 0x04 0x00 0x0A 0x00
 **IR camera ID** | select camera model: id, 0 | **H** | **0x05** | H,1,0 | 0x05 0x00 0x01 0x00
 **stop** | interrupt: no params | **I** | **0x06** | I,0,0 | 0x06 0x00 0x00 0x00
@@ -51,10 +51,6 @@ Sony | 6
 
 
 At the moment only one camera can be supported at a single point in time but switching IR is potentially possible any time during a command sequence.
-
-## wireing BLE HM-10 to Arduino
-
-![BLE Module](https://www.heise.de/developer/artikel/Bluetooth-Auf-den-blauen-Zahn-gefuehlt-3361763.html?view=zoom;zoom=8)
 
 
 
